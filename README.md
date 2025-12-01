@@ -15,13 +15,19 @@ First [install winzy](https://github.com/sukhbinder/winzy) by typing
 pip install winzy
 ```
 
-Then install this plugin in the same environment as your winzy application.
+Then install this plugin in the same environment as your winzy application (the `winzy install` command is recommended):
 ```bash
 winzy install winzy-hotkeys
 ```
+
 ## Usage
 
-To get help type ``winzy  hotkeys --help``
+To get help type `winzy hotkeys --help`
+
+### Tip
+It is always good to see what commands are available and what they do.
+To see all available commands, type `winzy --help`.
+To see all hotkeys commands, type `winzy hotkeys --help`.
 
 ## Development
 

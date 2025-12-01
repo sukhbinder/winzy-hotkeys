@@ -9,8 +9,8 @@ def test_create_parser():
 
     assert parser is not None
 
-    result = parser.parse_args(['--test', 'hello'])
-    assert result.test == "hello"
+    result = parser.parse_args([])
+    assert result.yaml_filename is not None
 
 
 def test_plugin(capsys):
